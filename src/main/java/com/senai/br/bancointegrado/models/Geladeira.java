@@ -21,13 +21,21 @@ public class Geladeira{
     @Column(name="tipos_receitas")
     private String tipoReceitas;
 
+    @Column(name="receitas")
+    private String receitas;
+    
+    @Column(name="ingredientes")
+    private String ingredientes;
+
     public Geladeira() {
     }
 
-    public Geladeira(Integer id, String descricaoReceitas, String tipoReceitas) {
+    public Geladeira(Integer id, String descricaoReceitas, String tipoReceitas, String receitas, String ingredientes) {
         this.id = id;
         this.descricaoReceitas = descricaoReceitas;
         this.tipoReceitas = tipoReceitas;
+        this.receitas = receitas;
+        this.ingredientes = ingredientes;
     }
 
     public Integer getId() {
@@ -52,6 +60,22 @@ public class Geladeira{
 
     public void setTipoReceitas(String tipoReceitas) {
         this.tipoReceitas = tipoReceitas;
+    }
+
+    public String getReceitas() {
+        return receitas;
+    }
+
+    public void setReceitas(String receitas) {
+        this.receitas = receitas;
+    }
+
+    public String getIngredientes() {
+        return ingredientes;
+    }
+
+    public void setIngredientes(String ingredientes) {
+        this.ingredientes = ingredientes;
     }
 
     
